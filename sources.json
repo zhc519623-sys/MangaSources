@@ -1,0 +1,1 @@
+{  "name": "MangaSources",  "version": "1.0.0",  "sources": [    {      "id": "mangadex",      "name": "MangaDex",      "url": "https://mangadex.org",      "language": "multi",      "enabled": true    },    {      "id": "manganato",      "name": "Manganato",      "url": "https://manganato.com",      "language": "en",      "enabled": true    }  ]}
